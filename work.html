@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ParkWatch group capstone, an individual practicum learning note, and separate independent projects in election data and bank marketing.">
+  <title>Projects | Derrick James Biana</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast" id="top"><div class="wrap">
+  <a class="brand" href="index.html" aria-label="Derrick James Biana, portfolio home"><span class="seal" aria-hidden="true">db</span>Portfolio</a>
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="internship.html">Internship</a>
+    <a href="work.html" aria-current="page">Projects</a>
+    <a href="reflections.html">Reflections</a>
+    <a href="resume.html">Résumé</a>
+  </nav>
+</div></header>
+<main id="main" class="wrap">
+<header class="intro"><p class="kicker">Selected work</p><h1>Academic &amp; independent projects</h1><p class="lead">ParkWatch brought my coursework in systems development into a team project. Alongside it, I’ve included an individual learning note and two data projects I pursued independently.</p></header><div class="reading-layout">
+  <nav class="section-list" aria-label="On this page">
+    <h2>On this page</h2>
+    <ul>
+      <li><a href="#parkwatch">ParkWatch</a></li>
+      <li><a href="#individual">Practicum note</a></li>
+      <li><a href="#polis">polis-ph</a></li>
+      <li><a href="#bank">Bank Marketing</a></li>
+    </ul>
+  </nav>
+  <div class="entries">
+<section class="chapter" id="parkwatch">
+<header><p class="kicker">Academic work · Group capstone</p><h2>ParkWatch</h2></header>
+<div><p>ParkWatch connects a citizen’s traffic-violation report to a staff review process across barangays. Residents can submit a report anonymously. Plate recognition helps staff read the vehicle information, and role-based portals give the people reviewing it a place to follow up.</p><h3>My role</h3><p>I led our four-person team. Together we built the interface in React, an API in Node.js and Express, and a MySQL database. The application combines Google Cloud Vision for plate recognition with Firebase Cloud Messaging for notifications.</p><h3>A design lesson</h3><p>Submitting a report and reviewing one are different jobs. Thinking through what each person needs to see made the reason for separate interfaces much clearer to me.</p><p><a href="https://github.com/djmbiana/ParkWatch">Explore the group capstone on GitHub</a></p>
+<figure class="evidence screenshot">
+  <a href="assets/images/parkwatch-entry.webp" aria-label="Open image: ParkWatch entry screen with separate choices for citizens and staff.">
+    <img src="assets/images/parkwatch-entry.webp" width="585" height="515" loading="lazy" alt="ParkWatch entry screen with separate choices for citizens and staff.">
+  </a>
+  <figcaption>A resident can start a parking report without an account. Barangay staff and officials use a separate sign-in.</figcaption>
+</figure></div>
+</section><section class="chapter" id="individual">
+<header><p class="kicker">Academic work · Individual</p><h2>From process map to handoff</h2></header>
+<div><p>This individual practicum note, prepared for the portfolio, applies a systems-analysis lesson to the PULSE design. It explains how to describe an event, its owner, and the evidence the next person needs.</p><p><a href="assets/documents/practicum-note.txt">Read the individual practicum note (text file)</a></p><!-- SLOT COURSEWORK START -->
+<aside class="slot"><strong>Original individual coursework · Placeholder</strong><p>Space for a graded class report, case study, or other individual submission cleared for sharing.</p></aside>
+<!-- SLOT COURSEWORK END --></div>
+</section><section class="chapter" id="polis">
+<header><p class="kicker">Independent project · Data engineering</p><h2>polis-ph</h2></header>
+<div><p>I wanted a reader to be able to explore the 2025 Philippine midterm election results without having to process precinct files first. I built a pipeline that ingests source files into MongoDB, cleans them with PySpark, and models the results with dbt and DuckDB. A Streamlit dashboard makes regional comparisons possible.</p><h3>Why the model matters</h3><p>A precinct has a ballot count and many candidate vote counts. Keeping those measures in separate tables lets a reader compare candidates without counting the same precinct’s ballots once for every candidate. The repository documents coverage gaps that matter when interpreting totals.</p><p><a href="https://github.com/djmbiana/polis-ph">View the pipeline and dashboard documentation</a></p>
+
+<figure class="evidence screenshot">
+  <a href="assets/images/polis-senate.webp" aria-label="Open image: polis-ph Senate Results dashboard with a Philippine regional map and a ranking by total votes.">
+    <img src="assets/images/polis-senate.webp" width="1280" height="994" loading="lazy" alt="polis-ph Senate Results dashboard with a Philippine regional map and a ranking by total votes.">
+  </a>
+  <figcaption>The Senate Results view pairs a regional map with a ranked list. The coverage note identifies exclusions from the totals.</figcaption>
+</figure>
+<figure class="evidence"><video controls playsinline preload="metadata" poster="assets/images/pipeline.webp" width="800" height="450" aria-label="Silent illustrated guide to the polis-ph pipeline"><source src="assets/media/polis-overview.webm" type="video/webm"><a href="assets/media/polis-overview.webm">Open the pipeline video</a></video><figcaption>A short illustrated guide to polis-ph. Silent, with on-screen text.</figcaption></figure>
+<details><summary>Read the video transcript</summary><p>Collect: precinct files land in MongoDB. Organize: PySpark cleans the records, and dbt and DuckDB separate ballot and vote measures. Explore: Streamlit lets a reader compare regional results.</p></details></div>
+</section><section class="chapter" id="bank">
+<header><p class="kicker">Independent project · Business analytics</p><h2>Bank Marketing Contact Analysis</h2></header>
+<div><p>Do clients contacted more often subscribe more often? I used PostgreSQL to group clients by contact frequency, Power BI to visualize subscription rates, and Python to test the association.</p><h3>What the comparison showed</h3><p>In this dataset, 13.19% of clients contacted once or twice subscribed, compared with 8.75% of those contacted three or more times. The groups came from existing campaign records. Differences between the clients could help explain the gap, so the comparison alone cannot tell a bank how many calls to make.</p><p><a href="https://github.com/djmbiana/bank-marketing-ab-test-analysis">See the dashboard, queries and methodology</a></p>
+<figure class="evidence screenshot">
+  <a href="assets/images/bank-dashboard.webp" aria-label="Open image: Bank Marketing dashboard comparing conversion rates across call-frequency groups, balance tiers and client characteristics.">
+    <img src="assets/images/bank-dashboard.webp" width="1280" height="1010" loading="lazy" alt="Bank Marketing dashboard comparing conversion rates across call-frequency groups, balance tiers and client characteristics.">
+  </a>
+  <figcaption>The dashboard shows a 13.19% subscription rate among clients contacted once or twice and 8.75% among those contacted three or more times.</figcaption>
+</figure></div>
+</section>
+  </div>
+</div>
+</main>
+<footer><div class="wrap"><span>Derrick James Biana · Digital portfolio</span><a href="#top">Back to top</a></div></footer>
+</body>
+</html>

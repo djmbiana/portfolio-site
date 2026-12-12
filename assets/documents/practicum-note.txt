@@ -1,0 +1,11 @@
+From process map to handoff
+Derrick James Biana | Individual practicum learning note
+Prepared for this portfolio, December 2026
+
+In my Information Systems practicum, I helped design Project PULSE, a proposed benefits and reimbursement tracker. One point from Business Process Management became especially concrete: a handoff needs an event that two people can recognize. A box labeled "done" tells the next person very little about what has happened.
+
+Consider a fictional classroom example. A student has sent a form to an adviser. Sending the form and the adviser checking it are separate events. If both appear as "complete," the student may stop following up before anyone has read the form. Two labels, "sent for review" and "review confirmed," make the distinction visible.
+
+I would start a process map by writing a plain sentence for each handoff. Who has finished what? What can the next person see? Who can confirm that the work can proceed? I would ask both people to read that sentence before suggesting a reminder or a change to a screen.
+
+This is the habit I want to take from PULSE into my next systems project. A workflow is easier to test when a reviewer can point to a particular event and explain what should happen next.
